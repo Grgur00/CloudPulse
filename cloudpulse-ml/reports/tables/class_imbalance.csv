@@ -1,0 +1,5 @@
+horizon_minutes,positive,negative,positive_fraction,represented_injection_onsets,total_development_onsets,warning
+1,439,283736,0.0015448227324711885,439,495,onsets are not established independent incidents
+3,1319,282836,0.004641832802519751,440,495,onsets are not established independent incidents
+5,2199,281936,0.0077392788639203194,440,495,onsets are not established independent incidents
+10,4399,279686,0.015484802083883345,440,495,onsets are not established independent incidents

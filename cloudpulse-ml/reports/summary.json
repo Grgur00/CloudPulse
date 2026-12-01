@@ -1,0 +1,81 @@
+{
+  "dataset": "GAIA-MicroSS-July-resource-cohort",
+  "commit": "238a9e24ae0b69e7e05dff112652a3fa62db88fd",
+  "raw_metric_files": 120,
+  "raw_metric_observations": 4482646,
+  "raw_metric_bytes": 131988982,
+  "metric_count": 6,
+  "service_instances": 10,
+  "hosts": 4,
+  "first_timestamp": "2021-07-01 10:00:01+00:00",
+  "last_timestamp": "2021-07-31 15:59:57+00:00",
+  "raw_cadence_modes_seconds": [
+    30.0
+  ],
+  "missing_raw_values": 0,
+  "duplicate_raw_rows_within_files": 22401,
+  "cross_file_duplicate_timestamp_keys": 0,
+  "conflicting_timestamp_values_within_files": 8,
+  "raw_gaps_gt_90_seconds": 915,
+  "max_raw_gap_seconds": 216984.0,
+  "development_service_minutes_observed": 300408,
+  "development_injection_onsets": 495,
+  "development_onsets_by_kind": {
+    "memory": 495
+  },
+  "development_overlap_flags": 0,
+  "development_candidate_episode_groups": 433,
+  "verified_independent_experimental_runs": null,
+  "verified_service_incidents": null,
+  "proxy_h5_eligible_background_service_hours": 4698.933333333333,
+  "development_constant_features": [
+    "docker_network_in_errors"
+  ],
+  "development_near_constant_features": [
+    "docker_network_in_errors"
+  ],
+  "inventory_csv_members": 10689,
+  "inventory_metric_names": 2215,
+  "inventory_entity_names": 13,
+  "test_start_utc": "2021-07-25 00:00:00+00:00",
+  "figures": 16,
+  "forecasting_verdict": "Original service-incident forecasting is not established: no verified service incident/SLO labels, unresolved annotation timezone, and no independent run identifiers. Injection labels are feasibility proxies only.",
+  "class_imbalance": [
+    {
+      "horizon_minutes": 1,
+      "positive": 439,
+      "negative": 283736,
+      "positive_fraction": 0.0015448227324711885,
+      "represented_injection_onsets": 439,
+      "total_development_onsets": 495,
+      "warning": "onsets are not established independent incidents"
+    },
+    {
+      "horizon_minutes": 3,
+      "positive": 1319,
+      "negative": 282836,
+      "positive_fraction": 0.004641832802519751,
+      "represented_injection_onsets": 440,
+      "total_development_onsets": 495,
+      "warning": "onsets are not established independent incidents"
+    },
+    {
+      "horizon_minutes": 5,
+      "positive": 2199,
+      "negative": 281936,
+      "positive_fraction": 0.0077392788639203194,
+      "represented_injection_onsets": 440,
+      "total_development_onsets": 495,
+      "warning": "onsets are not established independent incidents"
+    },
+    {
+      "horizon_minutes": 10,
+      "positive": 4399,
+      "negative": 279686,
+      "positive_fraction": 0.015484802083883345,
+      "represented_injection_onsets": 440,
+      "total_development_onsets": 495,
+      "warning": "onsets are not established independent incidents"
+    }
+  ]
+}

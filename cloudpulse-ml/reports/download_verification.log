@@ -1,0 +1,2 @@
+.venv/bin/python scripts/download_dataset.py --config configs/dataset.yaml
+{"event": "acquisition_complete", "selected_metric_files": 120, "bytes": 174527805}

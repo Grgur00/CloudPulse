@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-12-01T16:21:03.339555+00:00",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python_version": "3.11.14",
+  "environment": "fresh virtual environment and empty raw storage in a separate clean source export; no claim of Linux/WSL execution",
+  "commands": {
+    "make setup": "passed; Python 3.11.14 supplied via PYTHON override",
+    "make download": "passed; independently acquired all pinned cohort members",
+    "make eda": "passed; CLI plus 24 code cells in clean kernel",
+    "make test": "passed; 20 tests"
+  },
+  "source_file_hashes_matched": 21,
+  "byte_identical_generated_artifacts": {
+    "reports/summary.json": true,
+    "reports/acquisition_manifest.json": true,
+    "reports/partition_protocol.json": true,
+    "reports/tables/aligned_memory_trajectory.csv": true,
+    "reports/tables/autocorrelation.csv": true,
+    "reports/tables/class_imbalance.csv": true,
+    "reports/tables/class_imbalance_by_service.csv": true,
+    "reports/tables/daily_medians.csv": true,
+    "reports/tables/daily_trends.csv": true,
+    "reports/tables/data_dictionary.csv": true,
+    "reports/tables/descriptive_statistics.csv": true,
+    "reports/tables/development_injections.csv": true,
+    "reports/tables/effect_sizes.csv": true,
+    "reports/tables/event_paired_summaries.csv": true,
+    "reports/tables/label_exclusions.csv": true,
+    "reports/tables/lag_correlations.csv": true,
+    "reports/tables/missing_minute_grid.csv": true,
+    "reports/tables/observations_by_service.csv": true,
+    "reports/tables/onset_eligibility.csv": true,
+    "reports/tables/pearson.csv": true,
+    "reports/tables/raw_file_audit.csv": true,
+    "reports/tables/spearman.csv": true,
+    "reports/tables/statistics_by_annotation_state.csv": true,
+    "reports/tables/statistics_by_proxy_period.csv": true,
+    "reports/tables/statistics_by_service.csv": true,
+    "reports/tables/timezone_sensitivity.csv": true,
+    "reports/tables/unparsed_annotations.csv": true
+  },
+  "notebook_execution": {
+    "status": "passed",
+    "clean_kernel": true,
+    "executed_code_cells": 24,
+    "python_version": "3.11.14",
+    "executed_utc": "2026-12-01T16:20:18.650708+00:00"
+  },
+  "limitations": [
+    "Data suitability, independent incident/run provenance, annotation clocks and clear licensing unresolved.",
+    "Cross-platform execution not performed."
+  ]
+}

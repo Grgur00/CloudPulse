@@ -1,0 +1,321 @@
+{
+  "commit": "7c73e77d5a5109d30461417757c1c6ba3c234534",
+  "cases": [
+    {
+      "path": "single/case1/Case-1.zip",
+      "lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:d2cfb8bfdf0820524ef1317bcc74febeb1dd1293109348d23a5f05c9e4cf7e2b\nsize 126544106\n",
+      "archive_bytes": 126544106,
+      "member_count": 37,
+      "annotations": [
+        {
+          "timestamp": [
+            1719256800,
+            1719271380,
+            1719284400
+          ],
+          "service": [
+            "paymentservice",
+            "frontend",
+            "frontend"
+          ],
+          "cmdb_id": [
+            "paymentservice-1",
+            "frontend-1",
+            "frontend-1"
+          ],
+          "failure_type": [
+            "cpu",
+            "memory",
+            "loss"
+          ],
+          "duration": [
+            540,
+            600,
+            600
+          ]
+        }
+      ],
+      "sampled_metric_coverage": [
+        {
+          "metric": "container_memory_usage_bytes",
+          "rows": 60615,
+          "first_epoch": 1719252000,
+          "last_epoch": 1719285600,
+          "containers": 27
+        }
+      ]
+    },
+    {
+      "path": "single/case2/Case-2.zip",
+      "lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:35aaa2f29aad91bda2c47adbc7f415ebdd0a868ac236bbde67c49d12d671bf05\nsize 81284534\n",
+      "archive_bytes": 81284534,
+      "member_count": 37,
+      "annotations": [
+        {
+          "timestamp": [
+            1719224520,
+            1719233340
+          ],
+          "service": [
+            "redis",
+            "currencyservice"
+          ],
+          "cmdb_id": [
+            "redis-cart-0",
+            "currencyservice-0"
+          ],
+          "failure_type": [
+            "pod-failure",
+            "pod-failure"
+          ],
+          "duration": [
+            600,
+            840
+          ]
+        }
+      ],
+      "sampled_metric_coverage": [
+        {
+          "metric": "container_memory_usage_bytes",
+          "rows": 38934,
+          "first_epoch": 1719223200,
+          "last_epoch": 1719244785,
+          "containers": 27
+        }
+      ]
+    },
+    {
+      "path": "complex/case1/Case-1.zip",
+      "lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:06dd207b41289e59f311db6ebc1cab4372cfe78371d0d82f84f62ebf7ebe9e23\nsize 451809723\n",
+      "archive_bytes": 451809723,
+      "member_count": 40,
+      "annotations": [
+        {
+          "timestamp": [
+            1719206280,
+            1719212100,
+            1719219600,
+            1719224520,
+            1719233340,
+            1719256800,
+            1719271380,
+            1719284400,
+            1719289800,
+            1719301860,
+            1719313200,
+            1719319860
+          ],
+          "service": [
+            "recommendationservice",
+            "cartservice",
+            "shippingservice",
+            "redis",
+            "currencyservice",
+            "paymentservice",
+            "frontend",
+            "frontend",
+            "checkoutservice",
+            "frontend",
+            "frontend",
+            "checkoutservice"
+          ],
+          "cmdb_id": [
+            "recommendationservice-1",
+            "cartservice-2",
+            "shippingservice-1",
+            "redis-cart-0",
+            "currencyservice-0",
+            "paymentservice-1",
+            "frontend-1",
+            "frontend-1",
+            "checkoutservice-1",
+            "frontend-1",
+            "frontend-1",
+            "checkoutservice-0"
+          ],
+          "failure_type": [
+            "cpu",
+            "memory",
+            "pod-failure",
+            "pod-failure",
+            "pod-failure",
+            "cpu",
+            "memory",
+            "loss",
+            "delay",
+            "loss",
+            "delay",
+            "delay"
+          ],
+          "duration": [
+            780,
+            540,
+            540,
+            600,
+            840,
+            540,
+            600,
+            600,
+            600,
+            900,
+            540,
+            720
+          ]
+        }
+      ],
+      "sampled_metric_coverage": [
+        {
+          "metric": "container_memory_usage_bytes",
+          "rows": 224399,
+          "first_epoch": 1719205200,
+          "last_epoch": 1719331185,
+          "containers": 27
+        }
+      ]
+    },
+    {
+      "path": "complex/case2/Case-2.zip",
+      "lfs_pointer": "version https://git-lfs.github.com/spec/v1\noid sha256:e0f8d87e4bd9e23457d2e22b0f97315a00e229f1055ed2d62279bbd9528aaed4\nsize 158850004\n",
+      "archive_bytes": 158850004,
+      "member_count": 41,
+      "annotations": [
+        {
+          "timestamp": [
+            1718770200,
+            1718770200,
+            1718770200,
+            1718774400,
+            1718774400,
+            1718774400,
+            1718786400,
+            1718786400,
+            1718786400,
+            1718792520,
+            1718792520,
+            1718792520,
+            1718792520,
+            1718792520,
+            1718794800,
+            1718794800,
+            1718794800,
+            1718806200,
+            1718806200,
+            1718806200,
+            1718809800,
+            1718809800,
+            1718809800
+          ],
+          "service": [
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "currencyservice",
+            "currencyservice",
+            "currencyservice",
+            "cartservice",
+            "cartservice",
+            "cartservice",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend",
+            "frontend"
+          ],
+          "cmdb_id": [
+            "frontend-0",
+            "frontend-1",
+            "frontend-2",
+            "frontend-0",
+            "frontend-1",
+            "frontend-2",
+            "currencyservice-0",
+            "currencyservice-1",
+            "currencyservice-2",
+            "cartservice-0",
+            "cartservice-1",
+            "cartservice-2",
+            "frontend-1",
+            "frontend-2",
+            "frontend-0",
+            "frontend-1",
+            "frontend-2",
+            "frontend-0",
+            "frontend-1",
+            "frontend-2",
+            "frontend-0",
+            "frontend-1",
+            "frontend-2"
+          ],
+          "failure_type": [
+            "loss",
+            "loss",
+            "loss",
+            "memory",
+            "memory",
+            "memory",
+            "cpu",
+            "cpu",
+            "cpu",
+            "pod-failure",
+            "pod-failure",
+            "pod-failure",
+            "delay",
+            "delay",
+            "loss",
+            "loss",
+            "loss",
+            "memory",
+            "memory",
+            "memory",
+            "loss",
+            "loss",
+            "loss"
+          ],
+          "duration": [
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            60,
+            60,
+            60,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600,
+            600
+          ]
+        }
+      ],
+      "sampled_metric_coverage": [
+        {
+          "metric": "container_memory_usage_bytes",
+          "rows": 77922,
+          "first_epoch": 1718769600,
+          "last_epoch": 1718812800,
+          "containers": 27
+        }
+      ]
+    }
+  ]
+}

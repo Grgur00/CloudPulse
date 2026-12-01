@@ -1,0 +1,7 @@
+metric,paired_onsets,calendar_days,median_paired_difference,cliffs_delta_on_event_summaries,interpretation
+docker_cpu_total_norm_pct,406,23,1.124610776601087e-06,-0.013261666140891526,descriptive; episodes and calendar days remain dependent; no p-values
+docker_memory_usage_pct,406,23,0.00039879480997723205,-0.0004064646072460265,descriptive; episodes and calendar days remain dependent; no p-values
+docker_memory_usage_total,406,23,1804288.0,0.0002608653449489573,descriptive; episodes and calendar days remain dependent; no p-values
+docker_network_in_bytes,406,23,7.4558100712704345,0.005763304132592406,descriptive; episodes and calendar days remain dependent; no p-values
+docker_network_in_errors,406,23,0.0,0.0,descriptive; episodes and calendar days remain dependent; no p-values
+docker_network_out_bytes,406,23,9.39799498259731,0.00821422504792646,descriptive; episodes and calendar days remain dependent; no p-values

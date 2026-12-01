@@ -1,0 +1,4 @@
+.venv/bin/python scripts/run_eda.py --config configs/dataset.yaml
+{"event": "eda_complete", "raw_rows": 4482646, "figures": 16, "development_onsets": 495}
+.venv/bin/python scripts/execute_notebook.py
+{"status": "passed", "clean_kernel": true, "executed_code_cells": 24, "python_version": "3.11.14", "executed_utc": "2026-12-01T16:18:53.789753+00:00"}

@@ -1,0 +1,7 @@
+feature,label,unit,meaning,dtype,source,prediction_time_availability
+docker_cpu_total_norm_pct,CPU utilization,fraction,CPU time normalized by cores; Metricbeat-name interpretation,float64,GAIA MicroSS metric CSV; filename identifies stream,after actual collection/ingestion; ingestion delay unavailable
+docker_memory_usage_pct,Memory utilization,fraction,Container memory usage proportion; Metricbeat-name interpretation,float64,GAIA MicroSS metric CSV; filename identifies stream,after actual collection/ingestion; ingestion delay unavailable
+docker_memory_usage_total,Memory usage,bytes,Container memory usage; source reformulation undocumented,float64,GAIA MicroSS metric CSV; filename identifies stream,after actual collection/ingestion; ingestion delay unavailable
+docker_network_in_bytes,Network input,source byte-valued units*,Nonmonotone fractional values; counter/rate transformation unverified,float64,GAIA MicroSS metric CSV; filename identifies stream,after actual collection/ingestion; ingestion delay unavailable
+docker_network_out_bytes,Network output,source byte-valued units*,Nonmonotone fractional values; counter/rate transformation unverified,float64,GAIA MicroSS metric CSV; filename identifies stream,after actual collection/ingestion; ingestion delay unavailable
+docker_network_in_errors,Network input errors,source error-valued units*,"Resource-interface errors, not application request errors",float64,GAIA MicroSS metric CSV; filename identifies stream,after actual collection/ingestion; ingestion delay unavailable

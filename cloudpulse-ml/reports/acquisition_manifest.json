@@ -1,0 +1,1143 @@
+{
+  "dataset": "GAIA-MicroSS-July-resource-cohort",
+  "repository": "CloudWise-OpenSource/GAIA-DataSet",
+  "commit": "238a9e24ae0b69e7e05dff112652a3fa62db88fd",
+  "selection": {
+    "services": [
+      "dbservice1",
+      "dbservice2",
+      "webservice1",
+      "webservice2",
+      "mobservice1",
+      "mobservice2",
+      "logservice1",
+      "logservice2",
+      "redisservice1",
+      "redisservice2"
+    ],
+    "metrics": [
+      "docker_cpu_total_norm_pct",
+      "docker_memory_usage_pct",
+      "docker_memory_usage_total",
+      "docker_network_in_bytes",
+      "docker_network_out_bytes",
+      "docker_network_in_errors"
+    ],
+    "periods": [
+      "2021-07-01_2021-07-15",
+      "2021-07-15_2021-07-31"
+    ]
+  },
+  "files": [
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 3,
+      "header_offset": 7578411,
+      "crc32": "c0f57b8a",
+      "path": "metric/dbservice1_0.0.0.4_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1189570,
+      "sha256": "a78a60dc5b713788afe9f7a5ea782bc1a9fdd32daff2f67efdeffe339aced176"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 18,
+      "header_offset": 9960724,
+      "crc32": "25ec992d",
+      "path": "metric/dbservice1_0.0.0.4_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1417367,
+      "sha256": "cd3a558731b7d300353def93e60775375ae84c523a3a97cfcf514ace8975c452"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 0,
+      "header_offset": 29764992,
+      "crc32": "7350c1aa",
+      "path": "metric/dbservice1_0.0.0.4_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1195158,
+      "sha256": "af22d4ec72364a87c0942c5e4f5ec5da363ee7b1f0189102b7fa3d0f2bfaf8ec"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 12,
+      "header_offset": 592145,
+      "crc32": "497be106",
+      "path": "metric/dbservice1_0.0.0.4_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1411616,
+      "sha256": "8088c2891030532a12eab60219c7136d6df23580cad1cde5e31044a6f9aa37b6"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 3,
+      "header_offset": 37192186,
+      "crc32": "82fca0e1",
+      "path": "metric/dbservice1_0.0.0.4_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 941434,
+      "sha256": "31f2749c096a175d1e1ac748afe2b71b94d7620f36a9eded1d2363cbc38e7081"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 20,
+      "header_offset": 21644360,
+      "crc32": "c192a6e2",
+      "path": "metric/dbservice1_0.0.0.4_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1118448,
+      "sha256": "4d5fb9af5b358cfb483ab92775516fe68059eadc24457632809dfa48cebd3687"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 30,
+      "header_offset": 40184386,
+      "crc32": "3fb8687c",
+      "path": "metric/dbservice1_0.0.0.4_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1158504,
+      "sha256": "f10756f66e182131aee886359b04a72cf015fde82fc1f5295f59b5cc1f8b2854"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 3,
+      "header_offset": 35942329,
+      "crc32": "d97ba988",
+      "path": "metric/dbservice1_0.0.0.4_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1381176,
+      "sha256": "fed8cd2ce3757df3df55ac1c5539f962db1aef1ac15fd52981f9870317d04121"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 6,
+      "header_offset": 15732205,
+      "crc32": "58e529d4",
+      "path": "metric/dbservice1_0.0.0.4_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 640672,
+      "sha256": "55edd2779338f55982607e19c60785f9c88ea18a02356120f737ec288663409a"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 12,
+      "header_offset": 46920645,
+      "crc32": "169e139e",
+      "path": "metric/dbservice1_0.0.0.4_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 762910,
+      "sha256": "568aa0ef35efcfd32953c2b060ef16b8086ec1dc28faa98e2fe12acf8d8a694d"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 4,
+      "header_offset": 14579449,
+      "crc32": "75762e2b",
+      "path": "metric/dbservice1_0.0.0.4_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1160579,
+      "sha256": "d7fb2e7e4e7a3f4c7d3d93564f72567c842a07c9277403e0380129aac2d5f752"
+    },
+    {
+      "source_member": "metric/dbservice1_0.0.0.4_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 16,
+      "header_offset": 13656573,
+      "crc32": "2136a884",
+      "path": "metric/dbservice1_0.0.0.4_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1382249,
+      "sha256": "f7311a3c58a7cdda9a5509f5934dd8c39eed43ab84715cedeb14522fbd8417b7"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 5,
+      "header_offset": 22744520,
+      "crc32": "cf6bb39c",
+      "path": "metric/dbservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1035082,
+      "sha256": "d004694889995ffa613fdfa3bc9cc2a87d803506ab83649a27df6a72ab3f11ee"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 0,
+      "header_offset": 38287099,
+      "crc32": "c0ed3a69",
+      "path": "metric/dbservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1413822,
+      "sha256": "293bc2350936b22df682688c11f8e8f7f792e221de622086c9c63747010367ed"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 11,
+      "header_offset": 37319097,
+      "crc32": "5dd8f444",
+      "path": "metric/dbservice2_0.0.0.2_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1033760,
+      "sha256": "bcf38c6bcac569f0b86316a49dd66415790477414a865a9e9cc63adc40ef7174"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 5,
+      "header_offset": 28612859,
+      "crc32": "ae943aa1",
+      "path": "metric/dbservice2_0.0.0.2_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1414452,
+      "sha256": "1961675124eeb72561589c2f3f6d4c933c6c23580024ec952d56e2e6d91493f4"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 22,
+      "header_offset": 35404116,
+      "crc32": "a66713c6",
+      "path": "metric/dbservice2_0.0.0.2_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 834286,
+      "sha256": "db502d134451017a0f8ca52f4ae829b9864a414f3b70662281fcc7be80a8b580"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 4,
+      "header_offset": 7721439,
+      "crc32": "c03e09c2",
+      "path": "metric/dbservice2_0.0.0.2_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1145086,
+      "sha256": "89b4542d6a39c34b67216097c4ee68de75aa26495c1757da7f03ead25ea0e62f"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 29,
+      "header_offset": 39694548,
+      "crc32": "24b27376",
+      "path": "metric/dbservice2_0.0.0.2_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1006769,
+      "sha256": "284c1b9a366f342ed62380625646e8a9ec41a7a1ab1be735d49772ce36119dc8"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 11,
+      "header_offset": 14446679,
+      "crc32": "2c9dfd38",
+      "path": "metric/dbservice2_0.0.0.2_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1373434,
+      "sha256": "9e861bfed65c5a305329b4536945c1e17aaaad3dca93d87ef2fb65de4b1aa54b"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 16,
+      "header_offset": 48523714,
+      "crc32": "cbaa81bf",
+      "path": "metric/dbservice2_0.0.0.2_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 556720,
+      "sha256": "f7bdc8c5dd881182abea3da5378c80e78004dbd94605a3958d254cde7530229b"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 0,
+      "header_offset": 869482,
+      "crc32": "aadb7bec",
+      "path": "metric/dbservice2_0.0.0.2_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 758968,
+      "sha256": "54821c925ddcedf3fdacba043fe2b8cc4f322ae3d4e0bbc9ce145994970d6702"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 30,
+      "header_offset": 23489319,
+      "crc32": "aa2879be",
+      "path": "metric/dbservice2_0.0.0.2_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1008345,
+      "sha256": "5e2dae625a0fdd62059f99d39f8c8e0a4e6111d6c5a188d30febe4c9dcb90a50"
+    },
+    {
+      "source_member": "metric/dbservice2_0.0.0.2_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 2,
+      "header_offset": 15927770,
+      "crc32": "e3ba0775",
+      "path": "metric/dbservice2_0.0.0.2_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1374651,
+      "sha256": "eec1edf7548e9e5deb1ca293ad940890ae623ff79da6e8804a93861dab89b92a"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 22,
+      "header_offset": 43305388,
+      "crc32": "7e88e4b4",
+      "path": "metric/logservice1_0.0.0.3_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1082267,
+      "sha256": "2f1a87bdd9c0ca966ee42a3e2e7651ee959a6a6fd0d7061d64768bf3eaad43ab"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 3,
+      "header_offset": 46414861,
+      "crc32": "45e09083",
+      "path": "metric/logservice1_0.0.0.3_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1414677,
+      "sha256": "b7f3ee5e42c2c7f51def4f348507ab74be128ec04ea60a7107c00f4b62b474b3"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 14,
+      "header_offset": 8684155,
+      "crc32": "1db2c528",
+      "path": "metric/logservice1_0.0.0.3_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1081608,
+      "sha256": "126c2919d374d398d5b253a3b1d519179428f84ecaf513d7a512a7c6361b801d"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 18,
+      "header_offset": 17986457,
+      "crc32": "362c730f",
+      "path": "metric/logservice1_0.0.0.3_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1410213,
+      "sha256": "6d9a23ae5071a0ec1de243a2f2b7044913a69a29fb23c8580ad3381ba43d96d5"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 18,
+      "header_offset": 6357511,
+      "crc32": "3dd1088f",
+      "path": "metric/logservice1_0.0.0.3_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 875059,
+      "sha256": "ec3952289a0154adf816a3025c20ee4c3f6e061668e0b91c6ab43e7cc06e899c"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 19,
+      "header_offset": 34367575,
+      "crc32": "f5570662",
+      "path": "metric/logservice1_0.0.0.3_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1142368,
+      "sha256": "75167930d4fd13b628d6a747fbe15ff6e73f3cb0b212da3b10fe4cc086cbf00c"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 1,
+      "header_offset": 7325487,
+      "crc32": "e1611a21",
+      "path": "metric/logservice1_0.0.0.3_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1048316,
+      "sha256": "a4bcbfc1deeb40c50e5185897efae4bee2d402c3c123842e868fdf4c750a3705"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 25,
+      "header_offset": 50553731,
+      "crc32": "c075e45f",
+      "path": "metric/logservice1_0.0.0.3_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1359637,
+      "sha256": "973a3ec2036674226ef48851af8c1e5975cd37a78dea5ca8a20fd025e71686ef"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 15,
+      "header_offset": 11055384,
+      "crc32": "dc0e1a67",
+      "path": "metric/logservice1_0.0.0.3_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 583378,
+      "sha256": "4fff6ebe89376c100a46499aec9ca8f1704d7351c068b56fa1f3c008fc9d93d5"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 21,
+      "header_offset": 22313721,
+      "crc32": "bb6b2342",
+      "path": "metric/logservice1_0.0.0.3_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 761866,
+      "sha256": "c9b0bc5daad2c60e6865a5bc11616650342f96a8354c895933dfdcab031b05d1"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 20,
+      "header_offset": 21070939,
+      "crc32": "e47a2a38",
+      "path": "metric/logservice1_0.0.0.3_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1054185,
+      "sha256": "433d7f7a98594c8766e19bc6fc0161ad59017c9b609832946c4e3dd360ef15ac"
+    },
+    {
+      "source_member": "metric/logservice1_0.0.0.3_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 33,
+      "header_offset": 19631967,
+      "crc32": "1cf6d99f",
+      "path": "metric/logservice1_0.0.0.3_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1373103,
+      "sha256": "a9ad46cd52e06c9aa8e6c5dc8744029880202923bb12a0b360b417b914700114"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 16,
+      "header_offset": 35891938,
+      "crc32": "c33eee30",
+      "path": "metric/logservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1034837,
+      "sha256": "eb3ed47a513e3ca74a8564440f3024d238e97ed5c87e2eadeffa1d72d1d1566c"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 32,
+      "header_offset": 46771905,
+      "crc32": "50bfeeae",
+      "path": "metric/logservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1415469,
+      "sha256": "662759221aeb569cd2c3baa7dff2bee2b9ee78ec353280be8d20d2c722e37e70"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 29,
+      "header_offset": 14654715,
+      "crc32": "fadab923",
+      "path": "metric/logservice2_0.0.0.2_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1032483,
+      "sha256": "78cf64f2be78378646722b1c2b9e6157b6859bd35f546e7cf0c462662ad4fe8d"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 11,
+      "header_offset": 45745073,
+      "crc32": "b7431be3",
+      "path": "metric/logservice2_0.0.0.2_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1414657,
+      "sha256": "64a796f3e048f4d3038b41fc325345b3653b9c2d8ab625794c40312ca0f3999b"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 7,
+      "header_offset": 8687431,
+      "crc32": "c6a16655",
+      "path": "metric/logservice2_0.0.0.2_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 834215,
+      "sha256": "0833b25ae1a1aaa0c185ce616706366a2c1f42ab8d62fd578ee015abd2570b12"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 2,
+      "header_offset": 30453862,
+      "crc32": "a0183c36",
+      "path": "metric/logservice2_0.0.0.2_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1145012,
+      "sha256": "7e8e934c9c887fdc5959422e0c92c7be6208c23ec5d73ab22d13943239574c6b"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 12,
+      "header_offset": 36485706,
+      "crc32": "df3790cb",
+      "path": "metric/logservice2_0.0.0.2_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1000863,
+      "sha256": "87012973540d89acd360e42867f602d2509215799f7b0edebe2dc5b10ed88a0c"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 2,
+      "header_offset": 17567915,
+      "crc32": "b0e46562",
+      "path": "metric/logservice2_0.0.0.2_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1354649,
+      "sha256": "755ec429bbf402305b0eaa3e152a3df6908aa2979b90ff2770334459ac633ee2"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 4,
+      "header_offset": 18008774,
+      "crc32": "5c86ea8f",
+      "path": "metric/logservice2_0.0.0.2_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 556720,
+      "sha256": "b2bca19f391d0a927585c219af8449d0a66aea10783ccfc8b52adac5f4a7923a"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 7,
+      "header_offset": 28169848,
+      "crc32": "461bf56b",
+      "path": "metric/logservice2_0.0.0.2_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 758914,
+      "sha256": "73d0d90814221ba2cf17ac406bab1cafd055c623f9127ae8581747341467a95f"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 34,
+      "header_offset": 37967698,
+      "crc32": "55b36a7d",
+      "path": "metric/logservice2_0.0.0.2_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1006070,
+      "sha256": "ee6c580323dcd4e6e2db442b2f4a12af3b312b504398fdb5a70832d3d666a0e3"
+    },
+    {
+      "source_member": "metric/logservice2_0.0.0.2_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 13,
+      "header_offset": 3346168,
+      "crc32": "edde7236",
+      "path": "metric/logservice2_0.0.0.2_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1367680,
+      "sha256": "7be833c246dcdb8c7e605e5acd1da2045fc33ccf7e81fa464615fda910649762"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 0,
+      "header_offset": 15646172,
+      "crc32": "fa0ac40f",
+      "path": "metric/mobservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1066789,
+      "sha256": "3fed20554f73029831d0e71fd2a8085164b70e39fd047a9f6a12b14360e9442b"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 6,
+      "header_offset": 50041218,
+      "crc32": "b4eb1ac2",
+      "path": "metric/mobservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1426542,
+      "sha256": "bb31cc70a16fc965339f8cf372874ff3755b047fd21873c5a4a2edbb5cc48678"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 0,
+      "header_offset": 3737501,
+      "crc32": "595d6e55",
+      "path": "metric/mobservice1_0.0.0.1_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1056433,
+      "sha256": "8ccf550ca262e805e7f97d101f5c9ab7c371f9476c7d79926bb2cd19e3bb8cff"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 30,
+      "header_offset": 21004612,
+      "crc32": "ec668930",
+      "path": "metric/mobservice1_0.0.0.1_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1409899,
+      "sha256": "f38562f9452c28bad27083dfa625e308b779fd2aa774f280cbcb97736e6b5a19"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 9,
+      "header_offset": 5192521,
+      "crc32": "19d287ee",
+      "path": "metric/mobservice1_0.0.0.1_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 856247,
+      "sha256": "877b9719e6043e4155327fdd60cbc7e169fd4b17ff14284a54876c006b50bb29"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 33,
+      "header_offset": 19150192,
+      "crc32": "2de3a3bf",
+      "path": "metric/mobservice1_0.0.0.1_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1143817,
+      "sha256": "43db10a0baefb660dfca7f9a8aba0f643dca4c98e871c373bab6d9b6ed757524"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 9,
+      "header_offset": 42691065,
+      "crc32": "ebe7eaf9",
+      "path": "metric/mobservice1_0.0.0.1_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1035008,
+      "sha256": "89c7c317959f47ea9f430d991fb861de8d3b0efa4c185c369d634a3d6203bee0"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 9,
+      "header_offset": 21403814,
+      "crc32": "1bc85c9f",
+      "path": "metric/mobservice1_0.0.0.1_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1379724,
+      "sha256": "60a5ebd15d7143c0abaf81d9c11f24dbeaa97899436e0a3f7eb116f01211a568"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 25,
+      "header_offset": 37145003,
+      "crc32": "f34c6ab6",
+      "path": "metric/mobservice1_0.0.0.1_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 570850,
+      "sha256": "d36c562221c253d60205e674d54e6d123d553b40cf1ae9df7c9869e131b13d88"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 6,
+      "header_offset": 5174286,
+      "crc32": "e495bdca",
+      "path": "metric/mobservice1_0.0.0.1_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 762748,
+      "sha256": "b50a22b1bd35bb97e8f485370cf8125bcec6959686cbe171373f474451313337"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 17,
+      "header_offset": 1528523,
+      "crc32": "6f938125",
+      "path": "metric/mobservice1_0.0.0.1_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1034513,
+      "sha256": "197533a396b44a996a40a6a97fab9c6801e7215a6ff3bccec168545677df648a"
+    },
+    {
+      "source_member": "metric/mobservice1_0.0.0.1_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 11,
+      "header_offset": 29376485,
+      "crc32": "798569a9",
+      "path": "metric/mobservice1_0.0.0.1_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1383797,
+      "sha256": "c405f4b87699f84bd293d6b02acf8727d5e2f9279bde7e1ee7464dd53e90b8ff"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 9,
+      "header_offset": 41385184,
+      "crc32": "25b132b7",
+      "path": "metric/mobservice2_0.0.0.4_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1191822,
+      "sha256": "ab455884f5ff603803648016abef27c4320237b1c8b456530e9ab4109ac7f253"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 3,
+      "header_offset": 25476451,
+      "crc32": "81524f11",
+      "path": "metric/mobservice2_0.0.0.4_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1415968,
+      "sha256": "cd7e624c4d3fc7c686acacb84440e57499e3f684635d602cebd19587d67413a3"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 24,
+      "header_offset": 1901662,
+      "crc32": "72db2f55",
+      "path": "metric/mobservice2_0.0.0.4_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1197489,
+      "sha256": "12e8c1f6f486ab9b760c42a035b5ed1550bdbe08c068212efb58f6294eb1af0b"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 7,
+      "header_offset": 7306618,
+      "crc32": "687e70ba",
+      "path": "metric/mobservice2_0.0.0.4_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1414883,
+      "sha256": "0594632ef07672e1c9526506f683a4cbd280b785843fd8e99233901afa802559"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 0,
+      "header_offset": 1010701,
+      "crc32": "1776a9ff",
+      "path": "metric/mobservice2_0.0.0.4_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 935191,
+      "sha256": "216e0640fc028fdadcc5edd6436775edb67e12809dda4114b0b94ec5c68575af"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 30,
+      "header_offset": 31518015,
+      "crc32": "0e031db3",
+      "path": "metric/mobservice2_0.0.0.4_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1108751,
+      "sha256": "a50f2a8330af3c8a7054328f2c516fb9ac61c16d42429466734e8d322384fc58"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 3,
+      "header_offset": 27387510,
+      "crc32": "eb43a71f",
+      "path": "metric/mobservice2_0.0.0.4_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1161554,
+      "sha256": "3fec07ffe1438a44a1ad64ac129fa81b558fc8c86c80bbb894fbc1978efa7788"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 31,
+      "header_offset": 12425999,
+      "crc32": "777bad80",
+      "path": "metric/mobservice2_0.0.0.4_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1379985,
+      "sha256": "e068815e1652d533a1c523b017984c5f860f9be47584a225d46a6dbfd6840814"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 4,
+      "header_offset": 2609428,
+      "crc32": "d70d9440",
+      "path": "metric/mobservice2_0.0.0.4_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 640672,
+      "sha256": "fda38cdfdac4c2cdc594e0986aa2fb02193ffe66a23d8fc0d1f4ca1219000fc8"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 32,
+      "header_offset": 27923714,
+      "crc32": "9f11dc88",
+      "path": "metric/mobservice2_0.0.0.4_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 762586,
+      "sha256": "eb8d5ae8a9e0e4e596e32c312f18095bf003703e8668802389357b6fa4afc98a"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 17,
+      "header_offset": 36209897,
+      "crc32": "1da53e80",
+      "path": "metric/mobservice2_0.0.0.4_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1160353,
+      "sha256": "c6046f0f731a9a6e9157f4bad57c9bc65c6518076666eacaf7d30d2379f254ce"
+    },
+    {
+      "source_member": "metric/mobservice2_0.0.0.4_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 7,
+      "header_offset": 42910072,
+      "crc32": "238b9680",
+      "path": "metric/mobservice2_0.0.0.4_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1383922,
+      "sha256": "202f23810845ed7413b4cd43d836e0bd00db63e1c60f32a07e783c3647de0f0c"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 31,
+      "header_offset": 34093418,
+      "crc32": "81b5f6a7",
+      "path": "metric/redisservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1070016,
+      "sha256": "b918aa35e610e04f2662613d6fb21b87a8aaa45029d9942a43b668ea77e9371d"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 33,
+      "header_offset": 24395682,
+      "crc32": "ef2ffa08",
+      "path": "metric/redisservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1425936,
+      "sha256": "67def2d9e693eec9f483db1e417f1f0693b435bc7221e8e81e28bb4e5116b78d"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 14,
+      "header_offset": 50745203,
+      "crc32": "5c1ac64f",
+      "path": "metric/redisservice1_0.0.0.1_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1055794,
+      "sha256": "a84d77e89f7ce5f6520d8a17f3408cbeca089877dba6a2294b7b85b8392d2689"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 14,
+      "header_offset": 39971019,
+      "crc32": "4e8e219f",
+      "path": "metric/redisservice1_0.0.0.1_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1410301,
+      "sha256": "f9424179dba77817e5098438d5f27afb5bcf31cfb555c4afd927b698e814c714"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 17,
+      "header_offset": 5699011,
+      "crc32": "02a1c38d",
+      "path": "metric/redisservice1_0.0.0.1_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 856267,
+      "sha256": "d85c37f7ba65ea17be1b24dc80bcffa5ce41f647d9e489e97e6f2457ae5a225c"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 16,
+      "header_offset": 29545511,
+      "crc32": "6287d629",
+      "path": "metric/redisservice1_0.0.0.1_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1143979,
+      "sha256": "d5c841ecf87e90a1016bfeb8452ca96a408b35295c3a7d5bae5b5b41e8bcc0ec"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 31,
+      "header_offset": 28543553,
+      "crc32": "8b7adca6",
+      "path": "metric/redisservice1_0.0.0.1_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1031226,
+      "sha256": "6d6e23d0f127f98a28ab557c6d82741010ff382f2af12e6c5c870dcd1c7eea68"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 23,
+      "header_offset": 44629950,
+      "crc32": "93af0c9d",
+      "path": "metric/redisservice1_0.0.0.1_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1373399,
+      "sha256": "917e4810546f5d867dd9f7be4edf19a21829173c8db62b1aeaa62f995be06b28"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 28,
+      "header_offset": 20953203,
+      "crc32": "244dd979",
+      "path": "metric/redisservice1_0.0.0.1_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 570850,
+      "sha256": "1f4a718adaf5704095fd0697c3f24215acccc810212afc921938dd1966ba0c85"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 21,
+      "header_offset": 11348390,
+      "crc32": "b9667db1",
+      "path": "metric/redisservice1_0.0.0.1_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 762640,
+      "sha256": "0bb2a9cfe00abb143808aedc045eec6a9fd24172a41954161579438f4bb92162"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 34,
+      "header_offset": 4111345,
+      "crc32": "2763f2fa",
+      "path": "metric/redisservice1_0.0.0.1_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1028357,
+      "sha256": "fda91a9c1798362ac9451f552a4eaab625bb1d73522355d46c741b101de88739"
+    },
+    {
+      "source_member": "metric/redisservice1_0.0.0.1_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 17,
+      "header_offset": 23123419,
+      "crc32": "fbebfcb8",
+      "path": "metric/redisservice1_0.0.0.1_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1365195,
+      "sha256": "3a48ce034832945966fd1eabe4a82a3b9dfb5d40d48bec4b8cad6e8a6002e9ae"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 5,
+      "header_offset": 22404203,
+      "crc32": "903cb27f",
+      "path": "metric/redisservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1032959,
+      "sha256": "7c7ad41516323c28e36c3a8661a80d181399097bc61d97fcf93feec135c62408"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 26,
+      "header_offset": 3020345,
+      "crc32": "5098930d",
+      "path": "metric/redisservice2_0.0.0.2_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1414639,
+      "sha256": "74f22a70197b6fd7a201d5e941eed3cfff00feb6e4e75dcdfc701cff61de86bb"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 18,
+      "header_offset": 25345707,
+      "crc32": "991f0383",
+      "path": "metric/redisservice2_0.0.0.2_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1031940,
+      "sha256": "af2bd8d759815c81a61549227085d0e517d25636a8e4d7eb016eb130600ea1a1"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 22,
+      "header_offset": 18365589,
+      "crc32": "95666213",
+      "path": "metric/redisservice2_0.0.0.2_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1409674,
+      "sha256": "3d2134e24af45b3e9dda6cd30eded0a673d7de8a9187a409895fe98252fbfd57"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 23,
+      "header_offset": 43803103,
+      "crc32": "d1dcd25b",
+      "path": "metric/redisservice2_0.0.0.2_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 834432,
+      "sha256": "5edaa87e9ea98afccdb81d122f2f43c17c7cf7731f90c00b86f19b22c50a6eac"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 31,
+      "header_offset": 32333198,
+      "crc32": "89039488",
+      "path": "metric/redisservice2_0.0.0.2_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1145086,
+      "sha256": "456bfd83ae05f0efadec1c4aaede68a8fdd2d8e32722fac5ea8ef1d0baa38a70"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 10,
+      "header_offset": 35183137,
+      "crc32": "7f8f3c47",
+      "path": "metric/redisservice2_0.0.0.2_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1005909,
+      "sha256": "0e48e9b98bf60e6a44dfc8eb957adca252e7fbb6a02ddcb3698841329d21e72f"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 25,
+      "header_offset": 33268936,
+      "crc32": "677faaa2",
+      "path": "metric/redisservice2_0.0.0.2_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1366244,
+      "sha256": "0f12d3214928cc446dded2dcae9892eac1c028ab4059f0d9349c8031259de022"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 33,
+      "header_offset": 24873070,
+      "crc32": "c1f4d6cc",
+      "path": "metric/redisservice2_0.0.0.2_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 556756,
+      "sha256": "81d2bf200592ddad2040c4e08cfeb45a3f1f543704075cc9b024aa21a9d6615b"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 10,
+      "header_offset": 43967902,
+      "crc32": "70465c94",
+      "path": "metric/redisservice2_0.0.0.2_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 758662,
+      "sha256": "3e5d86814e95dffdf7abbb17e9b2f05185dd3f06d2c9ca02c227f7cb48be0af1"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 4,
+      "header_offset": 6997943,
+      "crc32": "3b70e041",
+      "path": "metric/redisservice2_0.0.0.2_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1003456,
+      "sha256": "61d7b0d37d9b400c6fb14ad8e9efeeecab78e28d093f1989a167686dbc9bf931"
+    },
+    {
+      "source_member": "metric/redisservice2_0.0.0.2_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 0,
+      "header_offset": 8492818,
+      "crc32": "99e5fe63",
+      "path": "metric/redisservice2_0.0.0.2_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1358277,
+      "sha256": "e8d3d2b3d3379358c56e1a68d230453a4a8b000ba170a77837be7037961553a4"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 8,
+      "header_offset": 39085678,
+      "crc32": "172062e5",
+      "path": "metric/webservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1058424,
+      "sha256": "9beb2b72a8682ed90dac9a3d5540105db71a89103a5fda63a1220e9b22a762b9"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 33,
+      "header_offset": 650726,
+      "crc32": "83befaee",
+      "path": "metric/webservice1_0.0.0.1_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1418999,
+      "sha256": "2ba66f519497dcb3f4c11087775b0871287a1089d53c0ef45e35d5253b0a7e59"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 7,
+      "header_offset": 3641809,
+      "crc32": "f1fa49d9",
+      "path": "metric/webservice1_0.0.0.1_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1060444,
+      "sha256": "a67deffbaa68c97d9448e7c205bd024d2af75fb7461587c63d571af8bdefcf5f"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 2,
+      "header_offset": 13994762,
+      "crc32": "bd0ffcb4",
+      "path": "metric/webservice1_0.0.0.1_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1414647,
+      "sha256": "2c18f0d2f1cc80f11908e979e39deb2674b6892ff1edd642ef64bcfcd40b443c"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 0,
+      "header_offset": 41808770,
+      "crc32": "7cddf9b4",
+      "path": "metric/webservice1_0.0.0.1_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 854443,
+      "sha256": "811c38540ebcae2ed52b04da810f3c9a74978285aca7ace6fca6e3020694c15d"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 10,
+      "header_offset": 15763826,
+      "crc32": "58ddefdb",
+      "path": "metric/webservice1_0.0.0.1_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1143804,
+      "sha256": "2f79b12db22fcf866332b6db6237a4393231e599083f632e98196b4c4340a531"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 6,
+      "header_offset": 46145396,
+      "crc32": "f7eee930",
+      "path": "metric/webservice1_0.0.0.1_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1026548,
+      "sha256": "f1e40189f0e351d809bb204f72252663e6d1fa4dfc7029d78cd883e9411adee3"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 5,
+      "header_offset": 33429645,
+      "crc32": "ef8f26bb",
+      "path": "metric/webservice1_0.0.0.1_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1361648,
+      "sha256": "28b84c195678d54e93798b2ca8fe59c57330f9609ef788658d36bd23bd13422f"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 14,
+      "header_offset": 28991592,
+      "crc32": "fc9c5537",
+      "path": "metric/webservice1_0.0.0.1_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 570868,
+      "sha256": "2b4e9158f254095dff0cd921e485543ca4127f8b2b8d041697a03c93a8380280"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 0,
+      "header_offset": 3629224,
+      "crc32": "91249dbf",
+      "path": "metric/webservice1_0.0.0.1_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 762676,
+      "sha256": "3a525b4f79426aec51bc6cc6c2e1a08a7b4c5de9f9cb7b46007674bb9dcaae46"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 14,
+      "header_offset": 2208504,
+      "crc32": "98d52511",
+      "path": "metric/webservice1_0.0.0.1_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1032637,
+      "sha256": "6ae50111c910ad920ed6e6882dbf85fd50bef7a9827b97a6cf5139a838376f71"
+    },
+    {
+      "source_member": "metric/webservice1_0.0.0.1_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 0,
+      "header_offset": 13845297,
+      "crc32": "913838fd",
+      "path": "metric/webservice1_0.0.0.1_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1376603,
+      "sha256": "d2aa1d0090a0858e0d5bb5bdb1177b4cce90fedcee34017386c3edd43d6d254c"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "disk": 6,
+      "header_offset": 10874360,
+      "crc32": "a7b0fe47",
+      "path": "metric/webservice2_0.0.0.3_docker_cpu_total_norm_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1080735,
+      "sha256": "9f3a8be50d7f6cf0a437d5f3da5293454418b6a4de96aaa9518fdbb3557ef347"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "disk": 20,
+      "header_offset": 33751396,
+      "crc32": "3422d415",
+      "path": "metric/webservice2_0.0.0.3_docker_cpu_total_norm_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1415057,
+      "sha256": "66eb3f21430ff05f98e38a1978e2932e73b8a31796ce5231ae7df3fe505540c9"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "disk": 19,
+      "header_offset": 19060539,
+      "crc32": "865e5cf9",
+      "path": "metric/webservice2_0.0.0.3_docker_memory_usage_pct_2021-07-01_2021-07-15.csv",
+      "bytes": 1081443,
+      "sha256": "ef99acb8a4444e26e271ed8008f73bfad516307448fe8a316afb8351370a59e7"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "disk": 22,
+      "header_offset": 32899547,
+      "crc32": "a8d33fc0",
+      "path": "metric/webservice2_0.0.0.3_docker_memory_usage_pct_2021-07-15_2021-07-31.csv",
+      "bytes": 1411957,
+      "sha256": "3237982a250d906a50351206868c9c0018d6950da097a83bfe435baada35fb36"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "disk": 27,
+      "header_offset": 9083413,
+      "crc32": "36247b8b",
+      "path": "metric/webservice2_0.0.0.3_docker_memory_usage_total_2021-07-01_2021-07-15.csv",
+      "bytes": 873181,
+      "sha256": "f1a445d0b999e49fb3bdfe27f9029950fcbeadb1d39ad02923515989228813fa"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "disk": 26,
+      "header_offset": 41807154,
+      "crc32": "7abd0dca",
+      "path": "metric/webservice2_0.0.0.3_docker_memory_usage_total_2021-07-15_2021-07-31.csv",
+      "bytes": 1143017,
+      "sha256": "bbdd0e8bc1c358ab8338140667a7465e25b150c00fa05ea04628fec8f4b49f0a"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 18,
+      "header_offset": 21712645,
+      "crc32": "80013789",
+      "path": "metric/webservice2_0.0.0.3_docker_network_in_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1049160,
+      "sha256": "b64097d12b55408db3a82123992cd99bdca7b6855715f23fd735bdc45a1f1c8e"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 30,
+      "header_offset": 13081467,
+      "crc32": "e70ec03d",
+      "path": "metric/webservice2_0.0.0.3_docker_network_in_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1361258,
+      "sha256": "c5175646a7c48a8a9b1407d30f11b17e5662cd4dadf062c2d342e02ce2ef1f9a"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "disk": 13,
+      "header_offset": 16715453,
+      "crc32": "47838fb6",
+      "path": "metric/webservice2_0.0.0.3_docker_network_in_errors_2021-07-01_2021-07-15.csv",
+      "bytes": 583378,
+      "sha256": "79477224e82b3c0b3a5d78d4034823b7632da26804d35f6b82c24da9a8ba0e37"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "disk": 17,
+      "header_offset": 9536173,
+      "crc32": "e2eb2e3a",
+      "path": "metric/webservice2_0.0.0.3_docker_network_in_errors_2021-07-15_2021-07-31.csv",
+      "bytes": 762082,
+      "sha256": "4e2da601d3e338816f5ad42520f5e3fdcd05d94b280b2fb5764f3bda3c4ac022"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "disk": 4,
+      "header_offset": 46291396,
+      "crc32": "fd867cce",
+      "path": "metric/webservice2_0.0.0.3_docker_network_out_bytes_2021-07-01_2021-07-15.csv",
+      "bytes": 1055532,
+      "sha256": "ba72cac6b0cf3d19b39a1662b0ebe7703349ba9a862e1650fe7b40adf25e63af"
+    },
+    {
+      "source_member": "metric/webservice2_0.0.0.3_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "disk": 31,
+      "header_offset": 42905861,
+      "crc32": "563fbc66",
+      "path": "metric/webservice2_0.0.0.3_docker_network_out_bytes_2021-07-15_2021-07-31.csv",
+      "bytes": 1375600,
+      "sha256": "2f9896b1c8547577d61fc8c11a3ba542e8a138ef6f0c0032123452f9dc6975c2"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/CloudWise-OpenSource/GAIA-DataSet/238a9e24ae0b69e7e05dff112652a3fa62db88fd/LICENSE",
+      "path": "source/GAIA_LICENSE",
+      "bytes": 18092,
+      "sha256": "8177f97513213526df2cf6184d8ff986c675afb514d4e68a404010521b880643"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/CloudWise-OpenSource/GAIA-DataSet/238a9e24ae0b69e7e05dff112652a3fa62db88fd/README.md",
+      "path": "source/GAIA_README.md",
+      "bytes": 9711,
+      "sha256": "60643f9790c75391833c19e29d7b4c7e24d62c273b912befc100d347c3574beb"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/CloudWise-OpenSource/GAIA-DataSet/238a9e24ae0b69e7e05dff112652a3fa62db88fd/MicroSS/MicroSS%20system%20description.docx",
+      "path": "source/MicroSS.docx",
+      "bytes": 258606,
+      "sha256": "782d23658f5154b0871e59ad191ee7f4107c45fe8b6eb2776d46a97b0d2d3e6c"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/CloudWise-OpenSource/GAIA-DataSet/238a9e24ae0b69e7e05dff112652a3fa62db88fd/MicroSS/metric/metric_split.zip",
+      "path": "source/metric_split.zip",
+      "bytes": 41429279,
+      "sha256": "ef76505d48146603d6126972a64865dd94247d3da9a12856c39ddaa6931d6416"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/CloudWise-OpenSource/GAIA-DataSet/238a9e24ae0b69e7e05dff112652a3fa62db88fd/MicroSS/run/run.zip",
+      "path": "source/run.zip",
+      "bytes": 823135,
+      "sha256": "4ba62f1fa4033b1394830d23d9fee42b0ee3e5d00918e91dc6feed7c3035357c"
+    }
+  ]
+}

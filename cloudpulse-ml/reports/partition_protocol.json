@@ -1,0 +1,20 @@
+{
+  "status": "frozen before EDA by configured calendar boundaries",
+  "train": [
+    "2021-06-30T16:00:00Z",
+    "2021-07-20T00:00:00Z"
+  ],
+  "validation": [
+    "2021-07-20T00:00:00Z",
+    "2021-07-25T00:00:00Z"
+  ],
+  "test": [
+    "2021-07-25T00:00:00Z",
+    "2021-07-31T16:00:00Z"
+  ],
+  "support_rule": "t-W >= partition_start and t+H < partition_end",
+  "W_minutes": 15,
+  "maximum_H_minutes": 10,
+  "target_dependent_eda": "train + validation only; final test values and labels not analyzed",
+  "group_warning": "calendar blocks are not independent experimental runs"
+}

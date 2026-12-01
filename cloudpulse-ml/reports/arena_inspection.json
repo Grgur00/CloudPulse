@@ -1,0 +1,214 @@
+{
+  "commit": "7c73e77d5a5109d30461417757c1c6ba3c234534",
+  "inspected_archive": "single/case2/Case-2.zip",
+  "sha256": "35aaa2f29aad91bda2c47adbc7f415ebdd0a868ac236bbde67c49d12d671bf05",
+  "groundtruth": {
+    "timestamp": [
+      1719224520,
+      1719233340
+    ],
+    "service": [
+      "redis",
+      "currencyservice"
+    ],
+    "cmdb_id": [
+      "redis-cart-0",
+      "currencyservice-0"
+    ],
+    "failure_type": [
+      "pod-failure",
+      "pod-failure"
+    ],
+    "duration": [
+      600,
+      840
+    ]
+  },
+  "members": [
+    {
+      "name": "Case-2/",
+      "bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "Case-2/trace/",
+      "bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "Case-2/groundtruth/",
+      "bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "Case-2/log/",
+      "bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "Case-2/metric/",
+      "bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "Case-2/trace/trace.csv",
+      "bytes": 317051491,
+      "compressed_bytes": 54524888
+    },
+    {
+      "name": "Case-2/groundtruth/groundtruth.json",
+      "bytes": 202,
+      "compressed_bytes": 131
+    },
+    {
+      "name": "Case-2/log/log.csv",
+      "bytes": 164347609,
+      "compressed_bytes": 19016520
+    },
+    {
+      "name": "Case-2/metric/istio/",
+      "bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "Case-2/metric/container/",
+      "bytes": 0,
+      "compressed_bytes": 0
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_tcp_connections_opened_total.csv",
+      "bytes": 1229032,
+      "compressed_bytes": 41405
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_requests_total.csv",
+      "bytes": 16744907,
+      "compressed_bytes": 835391
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_request_duration_milliseconds_sum.csv",
+      "bytes": 20106188,
+      "compressed_bytes": 940069
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_response_messages_total.csv",
+      "bytes": 12547050,
+      "compressed_bytes": 631732
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_tcp_sent_bytes_total.csv",
+      "bytes": 1148742,
+      "compressed_bytes": 46643
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_tcp_connections_closed_total.csv",
+      "bytes": 1203016,
+      "compressed_bytes": 40074
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_response_bytes_sum.csv",
+      "bytes": 17786688,
+      "compressed_bytes": 937677
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_request_messages_total.csv",
+      "bytes": 12426174,
+      "compressed_bytes": 631426
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_request_bytes_sum.csv",
+      "bytes": 17614397,
+      "compressed_bytes": 920632
+    },
+    {
+      "name": "Case-2/metric/istio/kpi_istio_tcp_received_bytes_total.csv",
+      "bytes": 1198486,
+      "compressed_bytes": 47404
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_spec_cpu_shares.csv",
+      "bytes": 2673501,
+      "compressed_bytes": 125375
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_cpu_cfs_periods_total.csv",
+      "bytes": 3003229,
+      "compressed_bytes": 189981
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_spec_cpu_quota.csv",
+      "bytes": 2751369,
+      "compressed_bytes": 126239
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_cpu_usage_seconds_total.csv",
+      "bytes": 3043954,
+      "compressed_bytes": 195581
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_memory_usage_bytes.csv",
+      "bytes": 2987844,
+      "compressed_bytes": 197951
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_memory_working_set_bytes.csv",
+      "bytes": 3221448,
+      "compressed_bytes": 199881
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_memory_rss.csv",
+      "bytes": 2673333,
+      "compressed_bytes": 193011
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_cpu_user_seconds_total.csv",
+      "bytes": 2960099,
+      "compressed_bytes": 182770
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_cpu_cfs_throttled_seconds_total.csv",
+      "bytes": 3218577,
+      "compressed_bytes": 122537
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_memory_mapped_file.csv",
+      "bytes": 2946483,
+      "compressed_bytes": 157583
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_spec_memory_limit_bytes.csv",
+      "bytes": 3257511,
+      "compressed_bytes": 128164
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_cpu_cfs_throttled_periods_total.csv",
+      "bytes": 3218577,
+      "compressed_bytes": 122540
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_memory_cache.csv",
+      "bytes": 2713877,
+      "compressed_bytes": 159219
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_spec_cpu_period.csv",
+      "bytes": 2790303,
+      "compressed_bytes": 121673
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_threads.csv",
+      "bytes": 2323039,
+      "compressed_bytes": 138716
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_cpu_system_seconds_total.csv",
+      "bytes": 3021650,
+      "compressed_bytes": 178404
+    },
+    {
+      "name": "Case-2/metric/container/kpi_container_cpu_load_average_10s.csv",
+      "bytes": 2790303,
+      "compressed_bytes": 121651
+    }
+  ]
+}
