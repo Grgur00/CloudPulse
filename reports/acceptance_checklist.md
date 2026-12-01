@@ -4,7 +4,7 @@ The engineering and EDA work can be completed while the research-data suitabilit
 
 | Criterion | Status | Evidence or exact remaining blocker |
 |---|---|---|
-| Inspect workspace and preserve existing work | Complete | Existing parent `CloudPulse/README.md` and Git history retained; project created in `CloudPulse/cloudpulse-ml/` |
+| Inspect workspace and preserve existing work | Complete | Project files live at the `CloudPulse` repository root. Git history retains the original README and nested layout. |
 | Investigate both public candidates | Complete | Both pinned source trees/docs; all four actual AIOpsArena annotation members and sampled memory coverage inspected |
 | Acquire real primary exploratory data | Complete | 120 GAIA cohort CSVs; pinned commit, ZIP CRC/size validation and SHA256 manifest |
 | Acquire a suitable impact-defined incident forecasting dataset | **Incomplete** | Neither source establishes independent, impact-defined service incident onsets with reliable label surveillance; GAIA is an exploratory fallback |
